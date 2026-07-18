@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <main class="bg-[#F4B400] w-full h-full">
+        <div>  <h1 class="text-center font-bold text-4xl">MAC-KAY MODEL SCHOOL STUDENT EXAM GENERATOR</h1>
+        <p class="text-center font-serif mb-8 text-2xl">BrainTech AI Generator</p></div>
+      
+
+        <div class="flex gap-5 justify-center items-center">
+            <div class="bg-white w-96  rounded-xl shadow-xl p-6 m-5 ">
+                <h1 class=" text-2xl font-bold mb-3 px-2">Examination Instructions</h1>
+                <ul class="list-disc space-y-2 pl-5 text-lg font-bold mb-3 px-2">
+                    <li>Fill in all required fields</li>
+                    <li>Complete the exam within the given time limit</li>
+                    <li>Choose one answer for each question</li>
+                    <li>Submit the exam when finished</li>
+                    <li>Unanswered questions will be marked as incorrect</li>
+
+                </ul>
+            </div>
+
+             <form class="flex flex-col shawdow-xl gap-3 p-5"id="examForm">
+        <label for="name" class="text-white font-bold text-xl">Enter your full Name</label>
+        <input type="name" id="name" name="name" required placeholder="Enter your full Name" class="bg-gray-200 border-none outline-none rounded w-100 p-3">
+       <select name="grade" id="grade" class="bg-gray-200 border-none outline-none rounded w-100 p-3">
+            <option value="" class="font-bold">Select your grade</option>
+            <option value="PRIMARY 1">Primary 1</option>
+            <option value="PRIMARY 2">Primary 2</option>
+            <option value="PRIMARY 3">Primary 3</option>
+            <option value="PRIMARY 4">Primary 4</option>
+            <option value="PRIMARY 5">Primary 5</option>
+            <option value="JSS 1">JSS 1</option>
+            <option value="JSS 2">JSS 2</option>
+            <option value="JSS 3">JSS 3</option>
+            <option value="SSS 1">SSS 1</option>
+            <option value="SSS 2">SSS 2</option>
+            <option value="SSS 3">SSS 3</option>
+            <!-- Add more options as needed -->
+        </select>
+
+        <label for="reg" class="text-white font-bold text-xl">Enter your registration number</label>
+        <input type="text" id="regin" name="reg" required placeholder="e.g., MMS/P1/2026/001" class="bg-gray-200 border-none outline-none rounded w-100 p-3">
+        <p id="regError" class="text-red-500 text-sm-mt-1"></p>
+        
+       <label for="subject" class="text-white font-bold text-xl">Enter your subject</label>
+        <input type="text" id="subject" name="subject" required placeholder="English , Mathematics" class="bg-gray-200 border-none outline-none rounded w-100 p-3">
+       <button type="submit" class="w-40 p-3 bg-orange-500 text-black rounded focus:outline-none mt-2 ml-5 text-xl">Generate Exam</button>
+       </form>
+        </div>
+
+
+
+
+    </main>
+    <script src="./index.js"></script>
+</body>
+
+</html>
+

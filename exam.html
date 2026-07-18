@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+  <main class="bg-[#F4B400] w-full h-full">
+    <div>
+      <div>
+        <h1 class="text-center font-bold text-4xl">MAC-KAY MODEL SCHOOL STUDENT EXAM GENERATOR</h1>
+        <p class="text-center font-serif mb-8 text-2xl">BrainTech AI Generator</p>
+        <p><strong>NAME:</strong> <span id="studentName"></span></p>
+        <p><strong>Registration number:</strong> <span id="studentReg"></span></p>
+        <p><strong>Grade/Class:</strong> <span id="studentGrade"></span></p>
+        <p><strong>Subject:</strong> <span id="studentSubject"></span></p>
+        <p><strong>Timer:</strong> <span id="studentTimer"></span>1 hour and 30 minutes to complete this exam.</p>
+
+        <h2>Timer remaining: <span id="timerDisplay"></span></h2>
+      </div>
+
+      <button onclick="generateExam()"
+        class="w-full p-3 bg-orange-500 hover:bg-green-600 text-black rounded focus:outline-none px-4 py-2">Generate
+        Questions</button>
+
+      <div>
+        <div id="examContainer" class="mt-8 space-y-3"></div>
+        <h2 id="questionNumber" class="text-xl font-bold mb-4"></h2>
+        <p id="questionText" class="text-lg mb-6"></p>
+
+        <div id="optionsContainer" class="space-y-2 "></div>
+
+        <div">
+          <button id="prevBtn" class="bg-orange-500 text-white px-6 py-2 rounded">Previous</button>
+          <button id="nextBtn" class="bg-orange-500 text-white px-6 py-2 rounded">Next</button>
+         
+        </div>
+        <div id="questionNav" class="grid grid-cols-5 gap-2 mt-8"></div>
+      </div>
+
+        <form id="submitBtn">
+           <button class="bg-orange-500 text-white px-6 py-2 rounded">submit</button>
+        </form>
+    </div>
+
+
+
+  </main>
+  <script src="./exam.js"></script>
+</body>
+
+</html>
